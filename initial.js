@@ -76,4 +76,4 @@ switch (operacion) {
         break;
 }
 
-alert(`El resultado de la operacion es = ${caso}`)
+console.log(`El resultado de la operacion es = ${caso}`)
